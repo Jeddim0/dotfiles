@@ -4,11 +4,21 @@
 
 { config, lib, pkgs, ... }:
 
+let
+	home-manager = builtins.fetchTarball "https://github.com/nix-community/home-manager/archive/release-25.11.tar.gz";
+in
+
 {
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
+			(import "${home-manager}/nixos")
     ];
+
+	home-manager.useUserPackages = true;
+	home-manager.useGlobalPkgs = true;
+	home-manager.backupFileExtension = "backup";
+	home-manager.users.emma = import ./home.nix;
 
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
@@ -166,9 +176,4 @@
   #
   # For more information, see `man configuration.nix` or https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion .
   system.stateVersion = "26.11"; # Did you read the comment?
-  programs.bash.promptInit = ''
-    # ANSI escape sequence for red text, wrapped for bash prompt safety
-    PS1='\[\e[1;31m\]\u@\h:\w\$ \[\e[0m\]'
-  '';
 }
-

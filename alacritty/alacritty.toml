@@ -1,0 +1,10 @@
+[window]
+opacity = 0.9
+blur = true
+
+[font]
+normal = { family = "JetBrains Mono", style = "Regular" }
+size = 10.5
+
+[colors.normal]
+red = "#c01c28"
