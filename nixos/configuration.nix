@@ -101,19 +101,33 @@ in
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = with pkgs; [
-    vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
+    # get files
     wget
     git
     curl
-    neovim
+    aria2
+    yt-dlp
+
+    # terminal
     alacritty
-    appimage-run
+    ghostty
+    vim
+    neovim
     btop
     fastfetch
+    appimage-run
+    
+    # files
     pcmanfm-qt
     gvfs
+    mpv
+    chafa
+
+    # unfree apps
     discord
     spotify
+
+    # kde packages
     kdePackages.kate
     kdePackages.okular
     kdePackages.kcalc
