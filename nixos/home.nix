@@ -18,6 +18,7 @@
 	};
 
 	home.file.".config/alacritty".source = /home/emma/home-manager-dotfiles/alacritty;
+	home.file.".config/ghostty".source = /home/emma/home-manager-dotfiles/ghostty;
 	home.file.".config/btop".source = /home/emma/home-manager-dotfiles/btop;
 	home.file.".config/fastfetch".source = /home/emma/home-manager-dotfiles/fastfetch;
 	home.file.".config/pcmanfm-qt".source = /home/emma/home-manager-dotfiles/pcmanfm-qt;
