@@ -13,7 +13,7 @@
 		};
 
 		initExtra = ''
-			export PS1='\[\e[31;1m\]\u@\h:\w\$ \[\e[0m\]'
+			export PS1='\[\e[31;1m\]\u:\w\$ \[\e[0m\]'
 		'';
 	};
 
