@@ -17,6 +17,20 @@
 		'';
 	};
 
+	programs.vim = {
+		enable=true;
+		settings = {
+			number = true;
+			relativenumber = true;
+			tabstop = 2;
+		};
+		extraConfig = ''
+			set autoindent
+			inoremap jj <Esc>
+			colorscheme retrobox
+		'';
+	};
+
 	home.file.".config/alacritty".source = /home/emma/home-manager-dotfiles/alacritty;
 	home.file.".config/ghostty".source = /home/emma/home-manager-dotfiles/ghostty;
 	home.file.".config/btop".source = /home/emma/home-manager-dotfiles/btop;
