@@ -115,6 +115,7 @@ in
     neovim
     btop
     fastfetch
+    lazygit
     appimage-run
     
     # files
@@ -122,6 +123,7 @@ in
     gvfs
     mpv
     chafa
+    yazi
 
     # unfree apps
     discord
